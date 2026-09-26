@@ -314,7 +314,7 @@ Independent mode works. Split mode needs a custom rocBLAS build with
 
 - 🌐 Service: [ai.karlsencoin.org](https://ai.karlsencoin.org)
 - 💬 Discord: [discord.gg/QyrvshRBJV](https://discord.gg/QyrvshRBJV) (#dev channel for build help)
-- 📢 Telegram: [t.me/KarlsenTaskForce](https://t.me/KarlsenTaskForce)
+- 📢 Telegram: [t.me/KarlsenCoin](https://t.me/KarlsenCoin)
 - 🪙 Buy/sell $KLS: [NonKYC.io — KLS/USDT](https://nonkyc.io/market/KLS_USDT)
 - 🟢 NVIDIA version: [karlsenai-nvidia](https://github.com/karlsencoin/karlsenai-nvidia) (for NVIDIA cards)
 
